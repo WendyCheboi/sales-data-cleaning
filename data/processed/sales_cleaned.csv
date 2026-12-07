@@ -1,0 +1,8 @@
+Order_ID,Order_Date,Product,Quantity,Unit_Price,Region,Payment_Status
+ORD001,2026-09-01,Laptop,1,75000.0,Nairobi,Paid
+ORD002,2026-09-02,Mouse,2,1500.0,Mombasa,Paid
+ORD003,2026-09-02,Keyboard,1,2500.0,Nairobi,Paid
+ORD004,2026-09-03,Monitor,1,18000.0,Kisumu,Pending
+ORD005,2026-09-04,Mouse,3,1500.0,Mombasa,Paid
+ORD007,2026-09-05,Laptop,,75000.0,Nairobi,Paid
+ORD008,2026-09-06,Keyboard,2,2500.0,,Paid
